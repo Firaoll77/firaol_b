@@ -162,18 +162,18 @@ const PublicHome = () => {
       id: 1,
       title: "Regional Weather Prediction System",
       category: "Machine Learning",
-      description: "Developed and successfully defended a multi-output regression model to analyze and forecast complex regional environmental and weather variables for my final year capstone.",
-      tech: ["Python", "XGBoost", "scikit-learn", "pandas", "NumPy"],
-      link: "https://github.com"
+      description: "Full-stack ML platform forecasting regional weather for East Hararghe woredas. Combines an integrated Random Forest model with real-time Open-Meteo data, role-based dashboards (Farmers, Officials), and automated API endpoints.",
+      tech: ["Next.js", "FastAPI", "Python", "scikit-learn", "Supabase", "Tailwind CSS"],
+      link: "https://github.com/Firaoll77/Eastern-Hararghe_Weather_prediction.git"
     },
     {
       id: 2,
       title: "Internship Application & Matching Platform",
       category: "Full-Stack",
-      description: "Architected a web ecosystem connecting recent graduates with tech companies. Features secure user authentication, application tracking pipelines, and a responsive portal for managing listings.",
-      tech: ["Express.JS", "MySQL", "Next.js", "React", "Bootstrap"],
-      link: "https://github.com"
-    },
+      description: "End-to-end web ecosystem built for the Oromia Science and Technology Authority (OSTA). Features multi-step student application pipelines, PDF generation with digital signatures, multi-language support (English, Amharic, Afaan Oromo), and comprehensive administrative management.",
+      tech: ["Next.js", "Express.js", "MongoDB", "Node.js", "TypeScript", "Tailwind CSS"],
+      link: "https://github.com/Firaoll77/OSTA_internship.git"
+   },
     {
       id: 3,
       title: "Automated Telegram Daily Bible Verse sending bot",
