@@ -268,20 +268,20 @@ const PublicHome = () => {
             </div>
 
             {/* Stats Block */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
-              <div className="glass-panel" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
+            <div className="stats-grid">
+              <div className="glass-panel stat-card" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
                 <h4 style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--black)', marginBottom: '0.25rem' }}>Junior(0)</h4>
                 <p style={{ color: 'var(--dark-gray)', fontSize: '0.9rem' }}>Years of experience</p>
               </div>
-              <div className="glass-panel" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
+              <div className="glass-panel stat-card" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
                 <h4 style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--black)', marginBottom: '0.25rem' }}>5+</h4>
                 <p style={{ color: 'var(--dark-gray)', fontSize: '0.9rem' }}>Projects completed</p>
               </div>
-              <div className="glass-panel" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
+              <div className="glass-panel stat-card" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
                 <h4 style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--black)', marginBottom: '0.25rem' }}>2</h4>
                 <p style={{ color: 'var(--dark-gray)', fontSize: '0.9rem' }}>Companies worked with</p>
               </div>
-              <div className="glass-panel" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
+              <div className="glass-panel stat-card" style={{ padding: '1.5rem', textAlign: 'center', border: '1px solid var(--border-gray)' }}>
                 <h4 style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--black)', marginBottom: '0.25rem' }}>10+</h4>
                 <p style={{ color: 'var(--dark-gray)', fontSize: '0.9rem' }}>Technologies used</p>
               </div>

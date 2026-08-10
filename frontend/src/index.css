@@ -240,9 +240,35 @@ h1, h2, h3, h4, h5, h6 {
   gap: 2rem;
 }
 
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
 @media (max-width: 768px) {
   .grid-2 {
     grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .stat-card h4 {
+    font-size: 1.5rem !important;
+  }
+
+  .stat-card p {
+    font-size: 0.8rem !important;
+  }
+
+  #about .glass-panel {
+    padding: 1.5rem !important;
+  }
+
+  #about .grid-2 {
+    gap: 1.5rem !important;
   }
 }
 
