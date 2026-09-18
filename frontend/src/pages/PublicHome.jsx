@@ -15,7 +15,9 @@ import {
   Smartphone,
   Send,
   Terminal,
-  ArrowRight
+  ArrowRight,
+  TestTube2,
+  GitBranch
 } from 'lucide-react';
 
 const GithubIcon = ({ size = 24, ...props }) => (
@@ -154,12 +156,31 @@ const PublicHome = () => {
         { name: "React Native", icon: "devicon-react-original colored" },
         { name: "Android Studio", icon: "devicon-androidstudio-plain colored" }
       ]
+    },
+    {
+      category: "DevOps & Testing",
+      icon: <TestTube2 size={20} color="var(--primary-blue)" />,
+      items: [
+        { name: "Git", icon: "devicon-git-plain colored" },
+        { name: "Vitest", icon: "devicon-vitejs-plain colored" },
+        { name: "Playwright", icon: "devicon-playwright-plain colored" },
+        { name: "Testing Library", icon: "devicon-jest-plain colored" },
+        { name: "ESLint", icon: "devicon-eslint-plain colored" }
+      ]
     }
   ];
 
   const projects = [
     {
       id: 1,
+      title: "Clinic Management System",
+      category: "Full-Stack",
+      description: "Comprehensive clinic management system with patient registration, appointment scheduling, medical records management, and billing features. Built with modern web technologies for efficient healthcare administration.",
+      tech: ["React.js", "Node.js", "MongoDB", "Express.js"],
+      link: "https://github.com/Firaoll77/Clinic_Management-System.git"
+    },
+    {
+      id: 2,
       title: "Regional Weather Prediction System",
       category: "Machine Learning",
       description: "Full-stack ML platform forecasting regional weather for East Hararghe woredas. Combines an integrated Random Forest model with real-time Open-Meteo data, role-based dashboards (Farmers, Officials), and automated API endpoints.",
@@ -167,7 +188,7 @@ const PublicHome = () => {
       link: "https://github.com/Firaoll77/Eastern-Hararghe_Weather_prediction.git"
     },
     {
-      id: 2,
+      id: 3,
       title: "Internship Application & Matching Platform",
       category: "Full-Stack",
       description: "End-to-end web ecosystem built for the Oromia Science and Technology Authority (OSTA). Features multi-step student application pipelines, PDF generation with digital signatures, multi-language support (English, Amharic, Afaan Oromo), and comprehensive administrative management.",
@@ -175,7 +196,7 @@ const PublicHome = () => {
       link: "https://github.com/Firaoll77/OSTA_internship.git"
    },
     {
-      id: 3,
+      id: 4,
       title: "Automated Telegram Daily Bible Verse sending bot",
       category: "Backend / Automation",
       description: "Built and deployed a responsive Telegram bot utilizing webhooks, secure API routing, and custom command handlers to deliver automated data services and interactive user experiences.",
