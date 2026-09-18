@@ -16,8 +16,7 @@ import {
   Send,
   Terminal,
   ArrowRight,
-  TestTube2,
-  GitBranch
+  TestTube2
 } from 'lucide-react';
 
 const GithubIcon = ({ size = 24, ...props }) => (
@@ -164,8 +163,9 @@ const PublicHome = () => {
         { name: "Git", icon: "devicon-git-plain colored" },
         { name: "Vitest", icon: "devicon-vitejs-plain colored" },
         { name: "Playwright", icon: "devicon-playwright-plain colored" },
-        { name: "Testing Library", icon: "devicon-jest-plain colored" },
-        { name: "ESLint", icon: "devicon-eslint-plain colored" }
+        { name: "Jest", icon: "devicon-jest-plain colored" },
+        { name: "ESLint", icon: "devicon-eslint-plain colored" },
+        { name: "Docker", icon: "devicon-docker-plain colored" }
       ]
     }
   ];
