@@ -35,6 +35,8 @@ describe('App Component', () => {
         </BrowserRouter>
       </ThemeProvider>
     );
-    expect(screen.getByText(/Hi, I'm Firaol Bayisa/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: /Full-stack web apps built for real operations/i })
+    ).toBeInTheDocument();
   });
 });
